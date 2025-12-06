@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: "ohm-reg";
+    src: url("../media/FONTS/Ohm-Reg.woff");
+    font-weight: normal;
+}
+@font-face {
+    font-family: "ohm-bold";
+    src: url("../media/FONTS/Ohm-Bold.woff");
+    font-weight: normal;
+}
+body{
+    font-family: "ohm-reg";
+    width: 100%;
+    color: #f7cae0;
+    letter-spacing: 0.02em;
+    background: linear-gradient(to right, #e20613, #f29100);
+    background-size: cover;
+}
+div,
+h1,
+h2,
+h3,
+h4,
+h5 {
+    text-transform: uppercase;
+    font-family: "ohm-bold";
+    font-weight: 700;
+    font-style: normal;
+    color: #f7cae0;
+    line-height: 1.1em;
+    font-weight: normal;
+}
+
+/* nav */
+
+.pink-text{
+    color: #f7cae0;
+}
+
+nav {
+    background-color: #009fe2;
+}
+
+.navbar-collapse{
+    text-align: center;
+}
+
+.logo{
+    height: 100px;
+    width: auto;
+    float: left;
+    animation:spinX 5s linear infinite;
+}
+
+@keyframes spinX {
+    100% {
+        transform:rotate(360deg);
+    }
+}
+
+.header-size{
+    font-size: x-large;
+}
+
+.titel-size{
+    font-size: 65px;
+}
+
+.navbar-hover:hover{
+    color: white;
+}
+
+
+.podium1-img{
+    width: 350px;
+    height: 350px;
+ }
+
+.div1{
+    margin-top: 5px !important;
+    text-align: center;
+    color: #f7cae0;
+}
+
+.div2{
+    margin-top: 25px;
+}
+
+.div3{
+    margin-top: 5px !important;
+    text-align: center;
+    color: #f7cae0;
+}
+
+.div4 {
+    margin-top: 25px;
+}
+
+.div5{
+    margin-top: 25px;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #f7cae0;
+}
+
+.div6 {
+    margin-top: 25px;
+}
+
+.tijdschema-informatie{
+    text-align: center;
+    color: #f7cae0;
+    margin-top: 25px;
+    max-width: 800px;
+}
+
+.tijdschema-regel {
+    border: 2px solid white;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    color: #f7cae0;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+.parent {
+    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    }
+    
+    .div1 { grid-area: 1 / 1 / 2 / 2; }
+    .div2 { grid-area: 1 / 2 / 2 / 3; }
+    .div3 { grid-area: 2 / 1 / 3 / 2; }
+    .div4 { grid-area: 2 / 2 / 3 / 3; }
+    .div5 { grid-area: 3 / 1 / 4 / 2; }
+    .div6 { grid-area: 3 / 2 / 4 / 3; }
+
+@media (max-width: 960px) {
+    .parent {
+        display: block;
+    }
+}
+
+@media (max-width: 960px) {
+    .tijdschema-informatie{
+        max-width: 100%;
+    }
+}
+
